@@ -1,0 +1,11 @@
+dbm5b/vendor/
+dbm5b/node_modules/
+dbm5b/.env
+dbm5b/storage/*.key
+dbm5b/public/hot
+python-cbir/venv/
+python-cbir/__pycache__/
+python-cbir/*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
